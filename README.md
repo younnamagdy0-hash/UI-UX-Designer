@@ -1,11 +1,22 @@
-# 🚀 BrandLAB – Handmade Product Support & Marketing Platform
+#  BrandLAB – Handmade Product Support & Marketing Platform
 
-## 📌 Project Name
+
+
+# Group Code
+**GP_G674_P3**
+
+---
+# Project Device
+**Android**
+
+---
+
+# Project Name
 **BrandLAB**
 
 ---
 
-# 💡 Project Idea
+# Project Idea
 
 **BrandLAB** is an application designed to support small business owners, especially creators of **handmade products (Handmade)**. The app helps users create a **custom logo for their brand** easily, allowing small business owners to present their products more professionally.
 
@@ -13,9 +24,14 @@ The platform also enables users to **market and showcase their handmade products
 
 Additionally, the app helps buyers **discover original handmade products** and purchase directly from the creators, supporting small businesses and encouraging handmade craftsmanship.
 
----
 
-# 👥 Team Members
+براند لاب هو تطبيق مصمم لدعم أصحاب الأعمال الصغيرة، وخاصة صانعي المنتجات اليدوية يساعد التطبيق المستخدمين على إنشاء شعار مخصص لعلامتهم التجارية بسهولة، مما يسمح لأصحاب الأعمال الصغيرة بعرض منتجاتهم بشكل أكثر احترافية.
+
+كما تمكّن المنصة المستخدمين من تسويق وعرض منتجاتهم اليدوية، مما يساعد الحرفيين وأصحاب الأعمال الصغيرة على الوصول إلى جمهور أكبر مهتم بالمنتجات اليدوية.
+
+بالإضافة إلى ذلك، يساعد التطبيق المشترين على اكتشاف المنتجات اليدوية الأصلية وشرائها مباشرة من المبدعين، داعماً الأعمال الصغيرة ومشجعاً على الحرفية اليدوية.
+
+#  Team Members
 
 1. Younna Magdy  
 2. Hana Ahmed 
@@ -25,7 +41,7 @@ Additionally, the app helps buyers **discover original handmade products** and p
 
 ---
 
-# 📅 Project Plan
+#  Project Plan
 
 ## 1️⃣ Research & Analysis
 - Study the challenges faced by handmade product creators.  
@@ -95,13 +111,13 @@ Additionally, the app helps buyers **discover original handmade products** and p
 
 ---
 
-# 👨‍🏫 Instructor
+# Instructor
 
 Badr Sayed
 
 ---
 
-# 📂 Project Files
+# Project Files
 
 The full project files can be found here:
 
@@ -110,3 +126,7 @@ The full project files can be found here:
 - 📁 Posters  
 - 📁 UI/UX Screens  
 - 📁 Final Presentation
+
+# Project Link
+
+[Figma Link](https://www.figma.com/design/PS8XQrxv6si65X5M0eGeCm/GP_G674_P3?node-id=0-1&t=5rYNKDAQ5Dp86Zli-1)
