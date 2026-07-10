@@ -1,5 +1,5 @@
-# Graduation Project First Submission
-##  BrandLAB – Handmade Product Support & Marketing Platform
+# Graduation Project Third Submission
+##  Sanivo – Handmade Product Support & Marketing Platform
 
 ---
 ## Group Code
@@ -7,18 +7,18 @@
 
 ---
 ## Project Device
-**Android**
+**Android & Website**
 
 ---
 
 ## Project Name
-**BrandLAB**
+**Sanivo**
 
 ---
 
 ## Project Idea
 
-**BrandLAB** is an application designed to support small business owners, especially creators of **handmade products (Handmade)**. The app helps users create a **custom logo for their brand** easily, allowing small business owners to present their products more professionally.
+**Sanivo** is an application designed to support small business owners, especially creators of **handmade products (Handmade)**. The app helps users create a **custom logo for their brand** easily, allowing small business owners to present their products more professionally.
 
 The platform also enables users to **market and showcase their handmade products**, helping artisans and small business owners reach a larger audience interested in handmade goods.
 
